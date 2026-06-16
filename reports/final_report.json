@@ -1,0 +1,12 @@
+{
+    "model": "Random Forest",
+    "accuracy": 0.87,
+    "auc_roc": 0.94,
+    "top_features": [
+        "cp",
+        "thalachh",
+        "exng",
+        "oldpeak",
+        "caa"
+    ]
+}
